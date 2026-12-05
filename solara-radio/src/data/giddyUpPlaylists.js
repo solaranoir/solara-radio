@@ -222,6 +222,36 @@ export const giddyUpPlaylists = [
         "title": "Homestead Vol. 2: Southern Star",
         "url": "https://open.spotify.com/playlist/0U04Zetkklo5zdm7DSzjVe",
         "id": "0U04Zetkklo5zdm7DSzjVe"
+      },
+      {
+        "title": "Homestead Vol. 3: Last Crash Landing",
+        "url": "https://open.spotify.com/playlist/2C8rKFlXRNKK23vlYB6Bjf",
+        "id": "2C8rKFlXRNKK23vlYB6Bjf"
+      },
+      {
+        "title": "Homestead Vol. 4: The Red Dirt Remembers",
+        "url": "https://open.spotify.com/playlist/0xxu2xjUxixefCvbVz4nBa",
+        "id": "0xxu2xjUxixefCvbVz4nBa"
+      },
+      {
+        "title": "Homestead Vol. 5: Gossamer & Red Dirt",
+        "url": "https://open.spotify.com/playlist/0DgooAdwGWA1xd8RWqT9Hk",
+        "id": "0DgooAdwGWA1xd8RWqT9Hk"
+      },
+      {
+        "title": "Homestead Vol. 6: Becoming Jupiter",
+        "url": "https://open.spotify.com/playlist/2E8A7DDSP23JqiuMoArHLG",
+        "id": "2E8A7DDSP23JqiuMoArHLG"
+      },
+      {
+        "title": "Homestead Vol. 7: Cruising the Universe As Comet A117uUD",
+        "url": "https://open.spotify.com/playlist/1PDE0UcnNjeMtTo93N0eqh",
+        "id": "1PDE0UcnNjeMtTo93N0eqh"
+      },
+      {
+        "title": "Homestead Vol. 8: The 7 Worlds of TRAPPIST-1",
+        "url": "https://open.spotify.com/playlist/0vAkGDTDvZj2pnwR5zWP2A",
+        "id": "0vAkGDTDvZj2pnwR5zWP2A"
       }
     ]
   },
@@ -657,6 +687,36 @@ export const giddyUpPlaylists = [
         "title": "Orbital Daydream",
         "url": "https://open.spotify.com/playlist/0vdIXkUO5VamIJp2YAIOdl",
         "id": "0vdIXkUO5VamIJp2YAIOdl"
+      }
+    ]
+  },
+  {
+    "category": "Departure Lounge",
+    "playlists": [
+      {
+        "title": "Departure Lounge v.1: Fear When You Fly",
+        "url": "https://open.spotify.com/playlist/1WrwsoIVaNntDNPEVmJqlh",
+        "id": "1WrwsoIVaNntDNPEVmJqlh"
+      },
+      {
+        "title": "Departure Lounge v.2: Goodnight, Rhonda Lee",
+        "url": "https://open.spotify.com/playlist/7bv165MPjnqcYyumQattJQ",
+        "id": "7bv165MPjnqcYyumQattJQ"
+      },
+      {
+        "title": "Departure Lounge v.3: Such Great Heights",
+        "url": "https://open.spotify.com/playlist/4fWAC8adCUlwHzNHYqawLg",
+        "id": "4fWAC8adCUlwHzNHYqawLg"
+      },
+      {
+        "title": "Departure Lounge v.4: The Other Side of Paradise",
+        "url": "https://open.spotify.com/playlist/6RhHX8L50gSDFFOLP2Yyks",
+        "id": "6RhHX8L50gSDFFOLP2Yyks"
+      },
+      {
+        "title": "Departure Lounge v.5: Rendezvous in Low Earth Orbit",
+        "url": "https://open.spotify.com/playlist/2u47DtcJhkkRnPtRc9x8ZV",
+        "id": "2u47DtcJhkkRnPtRc9x8ZV"
       }
     ]
   }
